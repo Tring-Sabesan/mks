@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    container_name: publish-frontend-mks-1784701506001
+    ports:
+      - "8080:80"
+    env_file:
+      - .env
+    restart: unless-stopped
